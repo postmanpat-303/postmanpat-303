@@ -1,12 +1,14 @@
 <p align="center">
-  <img src="assets/banner.gif" alt="The Wave Family: BigWave Radio, ChipWave Studio and StreamWave. Free, open-source audio apps, built with the community." width="100%">
+  <img src="assets/wave-family.svg" alt="The Wave Family: Wave Hub, BigWave Radio, ChipWave Studio and StreamWave. Free, open-source audio apps, built with the community." width="100%">
 </p>
 
 # Hi, I’m Del 👋
 
-Welcome to my workbench. I’m **postmanpat**, and I build free, open-source audio apps in Rust with help from AI agents. I also make tools for 3D printing.
+Welcome to my workbench. I’m **postmanpat**, and I build free, open-source audio apps in Rust with help from AI agents. I also make tools for video editing, label printing and 3D printing.
 
-**[Download Wave Hub](https://github.com/postmanpat-303/WaveHub/releases/latest)** · [Watch the apps in action](#watch-the-apps-in-action) · [Say hello](#say-hello)
+**Languages** · Rust · Python · TypeScript · JavaScript · Rhai · **Blood-lang** (new to my workbench)
+
+**[Download Wave Hub](https://github.com/postmanpat-303/WaveHub/releases/latest)** · [More apps](#more-apps-from-my-workbench) · [Watch the apps in action](#watch-the-apps-in-action) · [Say hello](#say-hello)
 
 ## The Wave family
 
@@ -47,7 +49,14 @@ Pick an app for Windows, macOS or Linux, or grab **Wave Hub** to manage all thre
   </tr>
 </table>
 
-## Also on my workbench
+## More apps from my workbench
+
+| App | What you can do | Get started |
+| --- | --- | --- |
+| [**Label-IT**](https://github.com/postmanpat-303/labelit) | Design a barcode, proof a label at actual size or print a batch of addresses. | [Download](https://github.com/postmanpat-303/labelit/releases/latest) |
+| [**PrintCam Station**](https://github.com/postmanpat-303/printcam-station) | Watch several 3D printers on one screen and zoom in to check a layer. | [Download](https://github.com/postmanpat-303/printcam-station/releases/latest) |
+| [**3DPrint Ledger**](https://github.com/postmanpat-303/3DPrint_Ledger) | Track orders, payments, expenses and filament in a local workshop ledger. | [Releases](https://github.com/postmanpat-303/3DPrint_Ledger/releases) |
+| [**thatsacut**](https://github.com/postmanpat-303/thatsacut) | Cut several sections from a video and join the rest without re-encoding by default. | [Project guide](https://github.com/postmanpat-303/thatsacut#readme) |
 
 **[Shortwave for Windows](https://github.com/postmanpat-303/shortwave)** is my unofficial Windows port of [Shortwave](https://apps.gnome.org/Shortwave/), the GNOME radio player by Felix Häcker and contributors. [Download for 64-bit Windows](https://github.com/postmanpat-303/shortwave/releases/latest) · [Report a Windows issue](https://github.com/postmanpat-303/shortwave/issues)
 
