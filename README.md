@@ -80,7 +80,7 @@ Found a station you keep coming back to? Made a tune in ChipWave or recorded a p
 <table>
 <tr>
 <td align="center" width="33%"><a href="https://youtu.be/IxJTYOrA_0c"><img src="https://img.youtube.com/vi/IxJTYOrA_0c/hqdefault.jpg" alt="BigWave Radio promo"></a><br>🐺 <b>BigWave Radio</b><br>The wolf finds his pack<br><a href="https://youtube.com/shorts/i0QvJA0dhGk">▶ Short</a></td>
-<td align="center" width="33%"><a href="https://youtu.be/6VWhFZxexIc"><img src="https://img.youtube.com/vi/6VWhFZxexIc/hqdefault.jpg" alt="ChipWave Studio promo"></a><br>🦗 <b>ChipWave Studio</b><br>The cicada's summer song<br><a href="https://youtube.com/shorts/oAUfktjV1sg">▶ Short</a></td>
+<td align="center" width="33%"><a href="https://youtu.be/j1w23Pkuodg"><img src="assets/chipwave-promo.svg" alt="ChipWave Studio promo"></a><br>🦗 <b>ChipWave Studio</b><br>What’s new in v0.2.16.0<br><a href="https://youtu.be/4sbt7f9bIdw">▶ Short</a></td>
 <td align="center" width="33%"><a href="https://youtu.be/ZGsCz0rjXeg"><img src="https://img.youtube.com/vi/ZGsCz0rjXeg/hqdefault.jpg" alt="StreamWave promo"></a><br>🐋 <b>StreamWave</b><br>The whale and her calf<br><a href="https://youtube.com/shorts/N9Snk6MIkX0">▶ Short</a></td>
 </tr>
 </table>
