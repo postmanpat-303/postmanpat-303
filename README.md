@@ -2,60 +2,60 @@
   <img src="assets/banner.gif" alt="The Wave Family: BigWave Radio, ChipWave Studio and StreamWave. Free, open-source audio apps, built with the community." width="100%">
 </p>
 
-## 👋 Hi, I'm Del
+# Hi, I’m Del 👋
 
-A workbench full of audio apps, 3D-printed signs and hobby projects. I'm Del (aka **postmanpat**), and I build free, open-source audio software in **Rust**, with a lot of help from AI agents. Together they're the **Wave family**: a radio player, a music studio, a recorder for streamers and Wave Hub, a launcher that installs and updates the other three. All four are free. They get better every time someone tries them and tells me what they think, so come and say hello!
+Welcome to my workbench. I’m **postmanpat**, and I build free, open-source audio apps in Rust with help from AI agents. I also make tools for 3D printing.
 
-> 🦗 **ChipWave Tracker is now ChipWave Studio.** It started out as a simple tracker, but it's grown into a much bigger music-making project, with a built-in synth, an arranger, a mixer and MIDI. "Tracker" no longer fits what it is today, so it has a new name to match. Same free app, same cicada, and your old links still work.
+**[Download Wave Hub](https://github.com/postmanpat-303/WaveHub/releases/latest)** · [Watch the apps in action](#watch-the-apps-in-action) · [Say hello](#say-hello)
 
----
+## The Wave family
 
-## 🌊 The Wave family
+Pick an app for Windows, macOS or Linux, or grab **Wave Hub** to manage all three. For ChipWave Studio, check the project page for the latest build for your platform.
 
 <table>
   <tr>
-    <td width="96" align="center" valign="top"><a href="https://github.com/postmanpat-303/WaveHub"><img src="assets/wavehub_128.png" alt="Wave Hub icon: a trumpeting elephant on pink" width="80"></a></td>
-    <td valign="top">
-      <h3><a href="https://github.com/postmanpat-303/WaveHub">🐘 Wave Hub</a></h3>
-      A free launcher that installs, updates and opens all the Wave apps in one click, with checked downloads, Update all and light and dark themes.<br>
-      <b>Platforms:</b> Windows (setup or portable zip) · Linux (deb, rpm, Arch, AppImage) · Mac (dmg)  &nbsp;|&nbsp; Rust + egui · MIT<br>
-      <a href="https://github.com/postmanpat-303/WaveHub/releases/latest"><b>⬇ Download the latest release</b></a> · <a href="https://postmanpat-303.github.io/WaveHub/"><b>🌐 Website</b></a>
+    <td width="90" align="center"><a href="https://github.com/postmanpat-303/WaveHub"><img src="assets/wavehub_128.png" alt="Wave Hub" width="68"></a></td>
+    <td>
+      <b><a href="https://github.com/postmanpat-303/WaveHub">Wave Hub</a></b><br>
+      Install, update and launch all three audio apps from one place.<br>
+      <a href="https://github.com/postmanpat-303/WaveHub/releases/latest"><b>Download Wave Hub</b></a> · <a href="https://postmanpat-303.github.io/WaveHub/">Website</a>
     </td>
   </tr>
   <tr>
-    <td width="96" align="center" valign="top"><a href="https://github.com/postmanpat-303/BigWaveRadio"><img src="assets/bigwave_radio_128.png" alt="BigWave Radio icon: a howling wolf on green" width="80"></a></td>
-    <td valign="top">
-      <h3><a href="https://github.com/postmanpat-303/BigWaveRadio">🐺 BigWave Radio</a></h3>
-      A free internet radio player that streams thousands of stations from <a href="https://www.radio-browser.info">radio-browser.info</a>, with mood chips, Rhai plugins and a MilkDrop-style visualiser.<br>
-      <b>Platforms:</b> Windows · macOS (universal) · Linux (deb, rpm, Arch, AppImage)  &nbsp;|&nbsp; Rust + egui · MIT<br>
-      <a href="https://github.com/postmanpat-303/BigWaveRadio/releases/latest"><b>⬇ Download the latest release</b></a>
+    <td width="90" align="center"><a href="https://github.com/postmanpat-303/BigWaveRadio"><img src="assets/bigwave_radio_128.png" alt="BigWave Radio" width="68"></a></td>
+    <td>
+      <b><a href="https://github.com/postmanpat-303/BigWaveRadio">BigWave Radio</a></b><br>
+      Find a station to match your mood, switch on the visualiser and explore thousands of stations from <a href="https://www.radio-browser.info">Radio Browser</a>.<br>
+      <a href="https://github.com/postmanpat-303/BigWaveRadio/releases/latest"><b>Download</b></a> · <a href="https://github.com/postmanpat-303/BigWaveRadio-Plugins">Browse plugins</a>
     </td>
   </tr>
   <tr>
-    <td width="96" align="center" valign="top"><a href="https://github.com/postmanpat-303/ChipWaveStudio"><img src="assets/chipwave_tracker_128.png" alt="ChipWave Studio icon: a cicada on blue" width="80"></a></td>
-    <td valign="top">
-      <h3><a href="https://github.com/postmanpat-303/ChipWaveStudio">🦗 ChipWave Studio</a></h3>
-      An OctaMED-inspired music tracker with a built-in synth, a visual arranger, a mixer with sidechain ducking, MIDI input and WAV/MP3 export.<br>
-      <b>Platforms:</b> Windows (installer or portable zip) · Linux (build from source)  &nbsp;|&nbsp; Rust + egui · GPL-3.0<br>
-      <a href="https://github.com/postmanpat-303/ChipWaveStudio/releases/latest"><b>⬇ Download the latest release</b></a>
+    <td width="90" align="center"><a href="https://github.com/postmanpat-303/ChipWaveStudio"><img src="assets/chipwave_tracker_128.png" alt="ChipWave Studio" width="68"></a></td>
+    <td>
+      <b><a href="https://github.com/postmanpat-303/ChipWaveStudio">ChipWave Studio</a></b><br>
+      Write a pattern in the OctaMED-inspired tracker, play it with the built-in synth and arrange it into a full song. Formerly ChipWave Tracker.<br>
+      <a href="https://github.com/postmanpat-303/ChipWaveStudio#readme"><b>Downloads by platform</b></a> · <a href="https://github.com/postmanpat-303/ChipWaveStudio/releases/latest">Latest release</a> · <a href="https://youtu.be/j1w23Pkuodg">Watch a demo</a>
     </td>
   </tr>
   <tr>
-    <td width="96" align="center" valign="top"><a href="https://github.com/postmanpat-303/StreamWave"><img src="assets/streamwave_128.png" alt="StreamWave icon: a humpback whale breaching a wave on orange" width="80"></a></td>
-    <td valign="top">
-      <h3><a href="https://github.com/postmanpat-303/StreamWave">🐋 StreamWave</a></h3>
-      An audio recorder and editor for streamers and podcasters, with OBS sync, one-click Studio Sound and a rolling buffer so you never miss a take.<br>
-      <b>Platforms:</b> Windows · macOS (universal) · Linux (deb, rpm, Arch, AppImage)  &nbsp;|&nbsp; Tauri + Rust · MIT<br>
-      <a href="https://github.com/postmanpat-303/StreamWave/releases/latest"><b>⬇ Download the latest release</b></a>
+    <td width="90" align="center"><a href="https://github.com/postmanpat-303/StreamWave"><img src="assets/streamwave_128.png" alt="StreamWave" width="68"></a></td>
+    <td>
+      <b><a href="https://github.com/postmanpat-303/StreamWave">StreamWave</a></b><br>
+      Record your voice, clean up the audio and sync it with OBS for a stream or podcast.<br>
+      <a href="https://github.com/postmanpat-303/StreamWave/releases/latest"><b>Download</b></a> · <a href="https://github.com/postmanpat-303/StreamWave#readme">Explore features</a>
     </td>
   </tr>
 </table>
 
----
+## Also on my workbench
 
-## 🤝 Join the community
+**[Shortwave for Windows](https://github.com/postmanpat-303/shortwave)** is my unofficial Windows port of [Shortwave](https://apps.gnome.org/Shortwave/), the GNOME radio player by Felix Häcker and contributors. [Download for 64-bit Windows](https://github.com/postmanpat-303/shortwave/releases/latest) · [Report a Windows issue](https://github.com/postmanpat-303/shortwave/issues)
 
-**These apps are built with you, not just for you.** Ideas, questions, bug reports, screenshots of your setup, songs you made, streams you recorded: it all helps, and I read everything.
+**[Sign Maker for SolidCraft](https://github.com/postmanpat-303/SignMaker-for-SolidCraft)** is a companion to [SolidCraft](https://github.com/tangency-labs/solidcraft) that turns a line of text, a font and two colours into a 3D-printable sign. Preview it in 3D and export a two-part 3MF for your slicer. The Make button even steams for four seconds. [Website](https://postmanpat-303.github.io/SignMaker-for-SolidCraft/) · [Download](https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/latest)
+
+## Say hello
+
+Found a station you keep coming back to? Made a tune in ChipWave or recorded a podcast with StreamWave? I’d love to hear it. Drop a link in Discussions, ask a question or tell me what you’d change.
 
 | | 💬 Ideas, questions & show-and-tell | 🐞 Feedback |
 | --- | --- | --- |
@@ -64,18 +64,9 @@ A workbench full of audio apps, 3D-printed signs and hobby projects. I'm Del (ak
 | 🐋 **StreamWave** | [Discussions](https://github.com/postmanpat-303/StreamWave/discussions) | [Open an issue](https://github.com/postmanpat-303/StreamWave/issues/new) |
 | 🐘 **Wave Hub** | [Discussions](https://github.com/postmanpat-303/WaveHub/discussions) | [Open an issue](https://github.com/postmanpat-303/WaveHub/issues/new) |
 
-> [!TIP]
-> **Tried BigWave Radio on a Mac or Linux?** Those builds are brand new and have only been tested on build servers so far. A quick [it works on my system](https://github.com/postmanpat-303/BigWaveRadio/issues/new?template=works_for_me.yml) or [problem report](https://github.com/postmanpat-303/BigWaveRadio/issues/new?template=bug_report.yml) is the most useful thing you can do for the project. Thank you!
+> **Running BigWave Radio on macOS or Linux?** A quick [“it works”](https://github.com/postmanpat-303/BigWaveRadio/issues/new?template=works_for_me.yml) or [bug report](https://github.com/postmanpat-303/BigWaveRadio/issues/new?template=bug_report.yml) helps me check the builds on real machines.
 
-**Ways to join in**
-- 💡 **Share an idea** for a feature, a theme or a plugin
-- ❓ **Ask a question**: there are no silly ones
-- 🎨 **Show and tell**: your favourite stations, a ChipWave song, a StreamWave setup, a BigWave plugin
-- 🐞 **Report what works and what doesn't** on your system
-
----
-
-## 🎬 Watch the promos
+## Watch the apps in action
 
 <table>
 <tr>
@@ -85,15 +76,7 @@ A workbench full of audio apps, 3D-printed signs and hobby projects. I'm Del (ak
 </tr>
 </table>
 
-📺 More on the channel: [youtube.com/@whatgoesaround1551](https://www.youtube.com/@whatgoesaround1551)
-
----
-
-## 🧪 Beyond the waves
-
-The Wave family keeps me busy, but I also like trying out smaller projects. The latest is **[Sign Maker for SolidCraft](https://github.com/postmanpat-303/SignMaker-for-SolidCraft)**, a free companion for [SolidCraft](https://github.com/tangency-labs/solidcraft) that turns a line of text, a font and two colours into a 3D-print sign. It has a live 3D preview, a one-object two-part 3MF export, and a Make button that steams for four seconds.
-
-[Website](https://postmanpat-303.github.io/SignMaker-for-SolidCraft/) · [Source](https://github.com/postmanpat-303/SignMaker-for-SolidCraft) · [Download the latest release](https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/latest)
+📺 More demos on [youtube.com/@whatgoesaround1551](https://www.youtube.com/@whatgoesaround1551)
 
 ---
 
@@ -110,4 +93,4 @@ The Wave apps are free and always will be. If they make your day a little better
   <a href="https://paypal.me/derekh100"><img alt="Donate via PayPal" src="https://img.shields.io/badge/Donate-PayPal-0070ba?style=for-the-badge&logo=paypal&logoColor=white"></a>
 </p>
 
-Starring a repo ⭐ and telling a friend helps too. Thanks for stopping by! 🌊
+You can also star a repo ⭐ or tell a friend. Thanks for stopping by! 🌊
